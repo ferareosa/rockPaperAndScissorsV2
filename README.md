@@ -1,4 +1,4 @@
-https://rock-paper-and-scissors-nine.vercel.app/
+https://rock-paper-and-scissors-v2.vercel.app/
 
 # Arena Piedra, Papel o Tijera (v2)
 
