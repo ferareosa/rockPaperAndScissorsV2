@@ -1,0 +1,33 @@
+.DS_Store
+/.fleet/
+.idea/
+.vscode/
+node_modules/
+
+# Logs y diagnósticos
+*.log
+*.tsbuildinfo
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds
+/build/
+/dist/
+/coverage/
+/.react-router/
+
+# Entornos
+.env
+.env.*
+!.env.example
+
+# Sistemas operativos
+Thumbs.db
+.DS_Store
+ehthumbs.db
+
+# Otros
+*.local
+/tmp/
